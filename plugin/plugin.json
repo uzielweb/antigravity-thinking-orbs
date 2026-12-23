@@ -1,0 +1,12 @@
+{
+  "name": "thinking-orbs",
+  "displayName": "Thinking Orbs",
+  "version": "1.0.0",
+  "description": "Indicadores visuais Thinking Orbs em tempo real no painel lateral do Antigravity, sincronizados via hooks com o estado atual do agente (pensando, buscando, lendo, editando, executando e mais).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Abrir o painel Thinking Orbs",
+    "Mostrar as Thinking Orbs em modo de prévia dos 9 estados",
+    "Abrir Thinking Orbs no estado searching"
+  ]
+}
